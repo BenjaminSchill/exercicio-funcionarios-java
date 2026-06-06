@@ -20,7 +20,7 @@ public class Program {
 		int N = sc.nextInt(); 
 		
 		for (int i = 1; i <= N; i++) { 
-			System.out.println("Employe #" + i + " data: ");
+			System.out.println("Employee #" + i + " data: ");
 			System.out.print("Outsourced (y/n)? ");
 			char resp = sc.next().toLowerCase().charAt(0); 
 			sc.nextLine();
